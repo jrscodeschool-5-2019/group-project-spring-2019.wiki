@@ -7,7 +7,8 @@ Steps in terminal:
 5) navigate to `master` branch of project
 6) `cd api`
 7) `npm install`
-8) `npm run dev` to start node server
+8) `npm run dev` to start node server. 
+*NOTE*: if you do not have `nodemon` installed globally, you'll get an error with `npm run dev`. Resolve this by installing nodemon globally with `npm i -g nodemon`
 9) message should indicate `Server is listening on PORT 8000`
 10) open another terminal tab and navigate to master branch of project, `cd api` and run `code .` to open VS Code or open `api` folder directly from VS Code.
 
